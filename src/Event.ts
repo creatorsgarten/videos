@@ -211,6 +211,12 @@ const events = [
       url: 'https://luma.com/huxymark',
     },
   }),
+  new Event('sam2026', 'Software Architecture Meetup 2026', {
+    externalOrganizer: {
+      name: 'Software Architecture Meetup Bangkok',
+      url: 'https://www.facebook.com/sam.bangkok',
+    },
+  }),
 ]
 
 // To prevent YouTube API running out of quota,
