@@ -1,6 +1,6 @@
 ---
 title: Applying category theory with domain-driven design
-speaker: FIXME
+speaker: Chakrit Riddhagni
 youtube: enBbWOq5Rug
 managed: true
 published: false
