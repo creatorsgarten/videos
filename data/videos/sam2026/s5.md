@@ -6,4 +6,6 @@ youtube: x8wfBjNRz64
 managed: true
 published: false
 language: th
+subtitles:
+  - th
 ---
