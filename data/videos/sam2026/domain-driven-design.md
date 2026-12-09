@@ -6,4 +6,6 @@ managed: true
 published: false
 type: talk
 language: th
+subtitles:
+  - th
 ---
