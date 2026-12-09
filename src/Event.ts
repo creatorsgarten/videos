@@ -205,13 +205,18 @@ const events = [
       url: 'https://www.facebook.com/devMasterSomeday/',
     },
   }),
+  new Event('openclaw', 'OpenClaw Meetup Bangkok', {
+    externalOrganizer: {
+      name: 'WARROOM',
+      url: 'https://luma.com/huxymark',
+    },
+  }),
   new Event('sam2026', 'Software Architecture Meetup 2026', {
     externalOrganizer: {
       name: 'Software Architecture Meetup Bangkok',
       url: 'https://www.facebook.com/sam.bangkok',
     },
   }),
-  new Event('shtx', 'Stupid Hackathon X',
 ]
 
 // To prevent YouTube API running out of quota,
