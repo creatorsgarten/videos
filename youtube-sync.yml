@@ -26556,3 +26556,194 @@ video:im652kS0P8U:caption:th:
     isDraft: false
   state:
     id: AUieDaYNqFeU3VslDAQMXq5mSWaGuXXDgizX48Kiv0ALRMyPYTmv
+thumbnail:70QuMYIdBbw:
+  spec:
+    videoId: 70QuMYIdBbw
+    filePath: data/videos/sam2026/extreme-discussion.jpg
+    hash: 90d7945edb11fa3e5fb39df74295b4ff53bc918975ce67c1aa4cce11ae46a120
+  state: {}
+thumbnail:enBbWOq5Rug:
+  spec:
+    videoId: enBbWOq5Rug
+    filePath: data/videos/sam2026/domain-driven-design.jpg
+    hash: ec2761106ff1030df50a2e8602eada77074f5ae335148d58ca61fc958f2c042e
+  state: {}
+thumbnail:x8wfBjNRz64:
+  spec:
+    videoId: x8wfBjNRz64
+    filePath: data/videos/sam2026/redproof.jpg
+    hash: 46002cf83aa44c316fefcd5fe26b0c6238477ef5c9ddc68cfe958fa0d7d63bcc
+  state: {}
+video:70QuMYIdBbw:
+  spec:
+    id: 70QuMYIdBbw
+    snippet:
+      title: >-
+        Extreme Discussion by Thai Pangsakulyanont, Natechawin Suthison, Chakrit
+        Riddhagni
+      description: >-
+        Event: Software Architecture Meetup 2026
+
+        https://grtn.org/e/sam2026
+
+
+        Organized by: Software Architecture Meetup Bangkok
+
+        https://www.facebook.com/sam.bangkok
+
+        --------------------------------------------
+
+        Recorded and published by Creatorsgarten.
+
+
+        Website:
+
+        https://creatorsgarten.org
+
+
+        Facebook:
+
+        https://facebook.com/creatorsgarten
+
+
+        Please consider supporting us by subscribing to the channel, and follow
+        upcoming events via our Facebook pages.
+
+
+        For reuse of this video under a more permissive license please get in
+        touch with us. The speakers retain the copyright for their performances.
+
+        mail@creatorsgarten.org
+
+
+        Want to learn more about this talk or spotted an error in the metadata?
+        Visit our site where you can help improve video information and details.
+
+        https://grtn.org/v/sam2026/extreme-discussion
+    status:
+      embeddable: true
+      selfDeclaredMadeForKids: false
+      privacyStatus: unlisted
+  state: {}
+video:enBbWOq5Rug:
+  spec:
+    id: enBbWOq5Rug
+    snippet:
+      title: Applying category theory with domain-driven design by Chakrit Riddhagni
+      description: >-
+        Event: Software Architecture Meetup 2026
+
+        https://grtn.org/e/sam2026
+
+
+        Organized by: Software Architecture Meetup Bangkok
+
+        https://www.facebook.com/sam.bangkok
+
+        --------------------------------------------
+
+        Recorded and published by Creatorsgarten.
+
+
+        Website:
+
+        https://creatorsgarten.org
+
+
+        Facebook:
+
+        https://facebook.com/creatorsgarten
+
+
+        Please consider supporting us by subscribing to the channel, and follow
+        upcoming events via our Facebook pages.
+
+
+        For reuse of this video under a more permissive license please get in
+        touch with us. The speakers retain the copyright for their performances.
+
+        mail@creatorsgarten.org
+
+
+        Want to read the full transcript or spotted an error? Visit our site
+        where you can report inaccuracies in subtitles or help improve video
+        metadata.
+
+        https://grtn.org/v/sam2026/domain-driven-design
+      defaultAudioLanguage: th
+    status:
+      embeddable: true
+      selfDeclaredMadeForKids: false
+      privacyStatus: unlisted
+  state: {}
+video:enBbWOq5Rug:caption:th:
+  spec:
+    videoId: enBbWOq5Rug
+    filePath: data/videos/sam2026/domain-driven-design_th.vtt
+    language: th
+    name: Thai
+    hash: 41af3ed9027bec92028c6535db1865d7a3409dead07677569de86d5dc9fd1443
+    isDraft: false
+  state:
+    id: AUieDaYGmxo9e9UDzhpBAlsnWKXbEsPWXfYUIvKipcRPYQIyTS58
+video:x8wfBjNRz64:
+  spec:
+    id: x8wfBjNRz64
+    snippet:
+      title: 'Redproof, anti-rot: Gate what you care by Salah Chalermthai'
+      description: >-
+        Event: Software Architecture Meetup 2026
+
+        https://grtn.org/e/sam2026
+
+
+        Organized by: Software Architecture Meetup Bangkok
+
+        https://www.facebook.com/sam.bangkok
+
+        --------------------------------------------
+
+        Recorded and published by Creatorsgarten.
+
+
+        Website:
+
+        https://creatorsgarten.org
+
+
+        Facebook:
+
+        https://facebook.com/creatorsgarten
+
+
+        Please consider supporting us by subscribing to the channel, and follow
+        upcoming events via our Facebook pages.
+
+
+        For reuse of this video under a more permissive license please get in
+        touch with us. The speakers retain the copyright for their performances.
+
+        mail@creatorsgarten.org
+
+
+        Want to read the full transcript or spotted an error? Visit our site
+        where you can report inaccuracies in subtitles or help improve video
+        metadata.
+
+        https://grtn.org/v/sam2026/redproof
+      defaultAudioLanguage: th
+    status:
+      embeddable: true
+      selfDeclaredMadeForKids: false
+      privacyStatus: unlisted
+  state: {}
+video:x8wfBjNRz64:caption:th:
+  spec:
+    videoId: x8wfBjNRz64
+    filePath: data/videos/sam2026/redproof_th.vtt
+    language: th
+    name: Thai
+    hash: 0f73386f3310736b1ef9d13a6bce31b2fa8373b4285d8aa12dbeef2374b490ff
+    isDraft: false
+  state:
+    id: AUieDaZV925JzNBHUin2oLTVVcxpA5lcxAPcNx9-p5oACzKUD3JK
